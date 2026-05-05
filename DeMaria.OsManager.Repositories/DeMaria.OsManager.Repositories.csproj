@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net46</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DeMaria.OsManager.Entities\DeMaria.OsManager.Entities.csproj" />
+    <ProjectReference Include="..\DeMaria.OsManager.Infra\DeMaria.OsManager.Infra.csproj" />
+  </ItemGroup>
+</Project>
